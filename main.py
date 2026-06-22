@@ -15,7 +15,6 @@ def get_users():
                  print(i["name"] ," : ", i["email"])
              print(response.elapsed.total_seconds())
    
-  
     except requests.exceptions.Timeout:
         print("Time out ")
     except requests.exceptions.ConnectionError:
@@ -25,3 +24,4 @@ def get_users():
     except Exception as e :
         print("Error : " ,e)
 get_users()
+
